@@ -11,6 +11,7 @@
   "dependencies": {
     "cheerio": "^1.1.2",
     "css": "^3.0.0",
-    "html-to-docx": "^1.8.0"
+    "html-to-docx": "^1.8.0",
+    "mammoth": "^1.11.0"
   }
 }
