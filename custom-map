@@ -1,0 +1,4 @@
+p[style-name='Centered'] => p.ql-center-align
+p[style-name='centre'] => p.ql-center-align
+p[style-name='Center'] => p.ql-center-align
+p[style-name='Center Text'] => p.ql-center-align

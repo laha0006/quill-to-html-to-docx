@@ -8,7 +8,7 @@ const HTMLtoDOCX = require("html-to-docx");
 
 const filePath = "./example.docx";
 const quillHtml =
-    '<p>test                                                                                                                                                 test</p><p class="ql-align-center"><strong><em><u>testd</u></em></strong></p>';
+    '<p>test</p><p class="ql-align-center"><strong><em><u>tested</u></em></strong></p>';
 const processedHtml = quillHtml;
 const htmlString = `<!DOCTYPE html>
 <html lang="en">
@@ -74,6 +74,8 @@ function classToInlineConvert(inputString) {
 }
 
 const convertedHtml = classToInlineConvert(htmlString);
+
+console.log("CONVERTED >>>>>>>>>>>>>>>>", convertedHtml);
 
 (async () => {
     const fileBuffer = await HTMLtoDOCX(convertedHtml, null, {
